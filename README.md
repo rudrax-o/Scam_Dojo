@@ -1,5 +1,8 @@
 # Scam Dojo - Sarvam AI Integration Guide
 
+[Uploading Screen Recording 2026-12-25 190053.zip…]()
+
+
 ## 🎯 Overview
 
 This document explains how to connect the Scam Dojo frontend to Sarvam's AI models to transform it from a simulation into a live voice game.
