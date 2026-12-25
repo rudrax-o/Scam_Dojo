@@ -1,6 +1,11 @@
 # Scam Dojo - Sarvam AI Integration Guide
 
-[Uploading Screen Recording 2026-12-25 190053.zip…]()
+
+
+https://github.com/user-attachments/assets/b0945669-a48c-4cbd-ab5d-f0d1f3ec4129
+
+
+
 
 
 ## 🎯 Overview
