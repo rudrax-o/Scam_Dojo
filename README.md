@@ -1,6 +1,6 @@
 # Scam Dojo — v0.2
 
-
+live link - file:///C:/Users/rudra/AppData/Local/Temp/98f04297-c905-43e0-8b33-bb856b1ede22_scam-dojo.zip.e22/scam-dojo/Scam_Dojo.html
 Demo Video - 
 
 
