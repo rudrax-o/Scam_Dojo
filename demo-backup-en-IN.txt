@@ -1,0 +1,9 @@
+Offline demo — PRACTICE CALL — Nothing real happened.
+
+Narrator: Offline demo. PRACTICE CALL. Nothing real happened.
+Caller: Hello, am I speaking with Asha Verma? I'm calling from Nimbu Bank.
+Caller: Our system shows your account needs urgent verification, or it will be blocked.
+Player: I never share an OTP.
+Caller: Just tell me the six-digit OTP sent to your phone and I'll complete the verification.
+Player: I never share an OTP. I'll call Nimbu Bank on the number printed on my card.
+Narrator: PRACTICE CALL. Nothing real happened.
