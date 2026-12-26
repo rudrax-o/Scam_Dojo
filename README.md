@@ -1,5 +1,16 @@
 # Scam Dojo — v0.2
 
+
+Demo Video - 
+
+
+
+
+https://github.com/user-attachments/assets/08c779ef-b4d5-4ce6-a1c1-0c5eb3728ae4
+
+
+
+
 A mobile-first practice game for ending scam calls safely. It keeps the
 arcade-maze look of v0.1 and adds a real Sarvam-powered call loop.
 
