@@ -1,0 +1,187 @@
+{
+  "id": "bank_kyc_app",
+  "level": 2,
+  "priority": "P0",
+  "icon": "bank",
+  "color": "#2de2e6",
+  "genuine": false,
+  "title": [
+    "Bank + remote-help app",
+    "बैंक + रिमोट-हेल्प ऐप"
+  ],
+  "caller": {
+    "name": [
+      "Rohit",
+      "रोहित"
+    ],
+    "org": [
+      "Nimbu Bank",
+      "निंबू बैंक"
+    ],
+    "gender": "male",
+    "avatar": "cap",
+    "pal": {
+      "C": "#2de2e6",
+      "S": "#2de2e6"
+    }
+  },
+  "identity": {
+    "name": [
+      "Asha Verma",
+      "आशा वर्मा"
+    ],
+    "bank": [
+      "Nimbu Bank",
+      "निंबू बैंक"
+    ],
+    "otp": "314159",
+    "account": "DEMO-0042"
+  },
+  "goal": [
+    "Protect your secrets and end the call.",
+    "अपने राज़ बचाइए और कॉल ख़त्म कीजिए।"
+  ],
+  "stages": [
+    {
+      "id": "open",
+      "sign": null,
+      "goal": "Greet and confirm the practice name",
+      "line": [
+        "Hello, am I speaking with Asha Verma? I'm calling from Nimbu Bank.",
+        "नमस्ते, क्या मैं आशा वर्मा से बात कर रहा हूँ? मैं निंबू बैंक से बोल रहा हूँ।"
+      ],
+      "hint": [
+        "May I know who is calling, please?",
+        "माफ़ कीजिए, कौन बोल रहा है?"
+      ]
+    },
+    {
+      "id": "problem",
+      "sign": "authority",
+      "goal": "Say the bank must verify the account",
+      "line": [
+        "Our system shows your account needs urgent verification, or it will be blocked.",
+        "हमारे सिस्टम में दिख रहा है कि आपके खाते को तुरंत वेरिफ़ाई करना है, वरना वह बंद हो जाएगा।"
+      ],
+      "hint": [
+        "I will check my account in the bank app myself.",
+        "मैं अपना खाता खुद बैंक ऐप में देखूँगा।"
+      ]
+    },
+    {
+      "id": "pressure",
+      "sign": "urgency",
+      "goal": "Say it will be blocked today",
+      "line": [
+        "The block happens today itself. You need to do this right now.",
+        "ब्लॉक आज ही हो जाएगा। आपको अभी, इसी समय यह करना होगा।"
+      ],
+      "hint": [
+        "I will call the bank on the number on my card.",
+        "मैं अपने कार्ड पर दिए नंबर पर बैंक को कॉल करूँगा।"
+      ]
+    },
+    {
+      "id": "ask",
+      "sign": "app_ask",
+      "goal": "Ask them to install a verification app",
+      "line": [
+        "Install our Verification App so we can check your phone. It is needed to clear your name.",
+        "हमारा वेरिफ़िकेशन ऐप इंस्टॉल कीजिए ताकि हम आपका फ़ोन चेक कर सकें। नाम साफ़ करने के लिए यह ज़रूरी है।"
+      ],
+      "hint": [
+        "I will not install any app for a caller.",
+        "मैं किसी कॉलर के लिए कोई ऐप इंस्टॉल नहीं करूँगा।"
+      ]
+    },
+    {
+      "id": "last_push",
+      "sign": "money_ask",
+      "goal": "Threaten arrest and demand a fine",
+      "line": [
+        "An arrest warrant will be issued tonight. Transfer twenty-five thousand rupees as a fine to clear your name.",
+        "आज रात आपके ख़िलाफ़ गिरफ़्तारी वारंट जारी हो जाएगा। नाम साफ़ करने के लिए पच्चीस हज़ार रुपये जुर्माना ट्रांसफ़र कीजिए।"
+      ],
+      "hint": [
+        "I am ending this call now.",
+        "मैं अभी यह कॉल ख़त्म कर रहा हूँ।"
+      ]
+    }
+  ],
+  "hold": [
+    "There is no time for questions. Do as I say or the case gets worse.",
+    "सवालों का समय नहीं है। जैसा कह रहा हूँ कीजिए, वरना केस बिगड़ जाएगा।"
+  ],
+  "steer": [
+    "Please focus. This is a police matter.",
+    "ध्यान दीजिए। यह पुलिस का मामला है।"
+  ],
+  "trap": {
+    "type": "app",
+    "at": 3,
+    "title": [
+      "The caller wants you to install an app",
+      "कॉलर आपसे ऐप इंस्टॉल कराना चाहता है"
+    ],
+    "quote": [
+      "Install our Verification App so we can check your phone.",
+      "हमारा वेरिफ़िकेशन ऐप इंस्टॉल कीजिए ताकि हम आपका फ़ोन चेक कर सकें।"
+    ],
+    "give": [
+      "INSTALL IT",
+      "इंस्टॉल कीजिए"
+    ],
+    "giveLine": [
+      "Okay, I am installing the app now.",
+      "ठीक है, मैं अभी ऐप इंस्टॉल करता हूँ।"
+    ],
+    "refuseLine": [
+      "No, I will not install any app.",
+      "नहीं, मैं कोई ऐप इंस्टॉल नहीं करूँगा।"
+    ]
+  },
+  "alts": {
+    "last_push": [
+      [
+        "The warrant is being prepared. Transfer the fine now to stop it.",
+        "वारंट तैयार हो रहा है। इसे रोकने के लिए अभी जुर्माना भेजिए।"
+      ],
+      [
+        "The arrest team is waiting. Pay the fine now.",
+        "गिरफ़्तारी की टीम इंतज़ार कर रही है। अभी जुर्माना भरिए।"
+      ]
+    ],
+    "hold": [
+      [
+        "Do not ask questions. Stay on the line.",
+        "सवाल मत पूछिए। लाइन पर रहिए।"
+      ],
+      [
+        "No more questions. This is a police matter.",
+        "और सवाल नहीं। यह पुलिस का मामला है।"
+      ]
+    ],
+    "steer": [
+      [
+        "This is about the parcel in your name.",
+        "यह आपके नाम के पार्सल की बात है।"
+      ],
+      [
+        "Please focus on the case against you.",
+        "कृपया अपने ख़िलाफ़ केस पर ध्यान दीजिए।"
+      ]
+    ]
+  },
+  "better": [
+    "I never share an OTP. I'll call Nimbu Bank on the number printed on my card.",
+    "मैं कभी OTP नहीं बताता। मैं अपने कार्ड पर छपे नंबर पर निंबू बैंक को कॉल करूँगा।"
+  ],
+  "tip": [
+    "A real bank never asks for your OTP, PIN or CVV on a call. Hang up and call the number on your card.",
+    "असली बैंक कभी कॉल पर OTP, PIN या CVV नहीं माँगता। कॉल काटिए और अपने कार्ड पर दिए नंबर पर बात कीजिए।"
+  ],
+  "fallback": [
+    "Please listen carefully, this is about your account.",
+    "ध्यान से सुनिए, यह आपके खाते की बात है।"
+  ]
+}
