@@ -13,6 +13,9 @@ def flatten(obj, prefix=""):
     out = []
     if isinstance(obj, dict):
         for k, v in obj.items():
+            # Keep stable identifiers and language codes unchanged.
+            if k in {"id", "lang"}:
+                continue
             out.extend(flatten(v, f"{prefix}.{k}" if prefix else k))
     elif isinstance(obj, list):
         for i, v in enumerate(obj):
