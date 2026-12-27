@@ -123,8 +123,9 @@ def main():
                 for path, text in batch:
                     out[path] = translate_plain(client, text, lang)
                 return out
-        with ThreadPoolExecutor(max_workers=4) as ex:
+                with ThreadPoolExecutor(max_workers=4) as ex:
             futures = [ex.submit(run, b) for b in batches]
+
             for fut in as_completed(futures):
                 try:
                     tr = fut.result()
@@ -134,7 +135,8 @@ def main():
                 except Exception as e:
                     errors += 1
                     print(f"{lang}: FAILED batch: {type(e).__name__} {str(e)[:200]}")
-              if errors == 0 and done == total:
+
+        if errors == 0 and done == total:
             with open(target, "w", encoding="utf-8") as f:
                 json.dump(doc, f, ensure_ascii=False, indent=2)
             print(f"{lang}: SUCCESS {done}/{total} -> {target}")
