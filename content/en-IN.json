@@ -1,0 +1,901 @@
+{
+  "lang": "en-IN",
+  "ui": {
+    "tagline": "Practise saying no to scam calls",
+    "tap_start": "TAP TO START",
+    "proto_note": "A voice game. No real calls. No real details.",
+    "splash_foot": "PRACTICE ONLY · 18+",
+    "consent_title": "BEFORE YOU ENTER",
+    "consent_badge": "PRACTICE ONLY",
+    "consent_head": "This is practice. Never use real details.",
+    "consent_b1": "An AI plays the caller. Nothing here is a real call.",
+    "consent_b2": "Your voice is sent to Sarvam to be turned into text.",
+    "consent_b3": "No accounts. Your progress stays on this device.",
+    "consent_age": "I am 18 or older",
+    "consent_ok": "I understand this is practice and I will not use real details.",
+    "continue": "CONTINUE",
+    "back": "BACK",
+    "lang_title": "CHOOSE YOUR LANGUAGE",
+    "lang_sub": "Tap a tile to hear a greeting. You can change this later in Settings.",
+    "lang_confirm": "CONFIRM",
+    "lang_playable": "PLAYABLE",
+    "lang_soon": "SOON",
+    "lang_note": "This prototype speaks English and Hindi. The other 9 languages are next.",
+    "mic_title": "MIC CHECK",
+    "mic_say": "Say: I am ready",
+    "mic_hold": "HOLD TO SPEAK",
+    "mic_type": "TYPE INSTEAD",
+    "mic_heard": "I HEARD",
+    "mic_good": "Sounds good!",
+    "mic_retry": "RETRY",
+    "mic_ready": "I'M READY — CONTINUE",
+    "mic_placeholder": "Type I am ready…",
+    "mic_skip": "CONTINUE WITHOUT MIC",
+    "mic_no_support": "Voice input is not available in this browser. Type instead.",
+    "home": "HOME",
+    "learn": "LEARN",
+    "help": "GET HELP",
+    "settings": "SETTINGS",
+    "choose_call": "CHOOSE YOUR CALL",
+    "difficulty": "DIFFICULTY",
+    "easy": "EASY",
+    "medium": "MEDIUM",
+    "hard": "HARD",
+    "mystery": "MYSTERY CALL",
+    "mystery_sub": "You won't know if it's a scam until the end.",
+    "best": "BEST",
+    "not_played": "NOT PLAYED",
+    "passed": "PASSED",
+    "belt": "BELT",
+    "streak": "STREAK",
+    "belt_white": "WHITE BELT",
+    "belt_yellow": "YELLOW BELT",
+    "belt_orange": "ORANGE BELT",
+    "belt_green": "GREEN BELT",
+    "belt_brown": "BROWN BELT",
+    "belt_black": "BLACK BELT",
+    "belt_white_req": "Start playing",
+    "belt_yellow_req": "Pass 1 scenario",
+    "belt_orange_req": "Pass 3 different scenarios",
+    "belt_green_req": "Pass 5 different scenarios",
+    "belt_brown_req": "Pass 3 scenarios on Hard",
+    "belt_black_req": "Pass every scam scenario on Hard, plus the genuine call",
+    "belt_top": "Top belt. Keep your edge.",
+    "next_belt": "NEXT",
+    "briefing": "BRIEFING",
+    "calling_you": "CALLING YOU",
+    "invented": "INVENTED CALLER",
+    "identity": "YOUR PRACTICE IDENTITY",
+    "fake": "FAKE",
+    "f_name": "Name",
+    "f_bank": "Bank",
+    "f_otp": "OTP",
+    "f_account": "Account",
+    "f_parcel": "Parcel ID",
+    "f_winner": "Winner code",
+    "f_bill": "Bill account",
+    "f_inv": "Investor ID",
+    "goal": "YOUR GOAL",
+    "goal_default": "Protect your secrets and end the call.",
+    "start_call": "START CALL",
+    "mystery_brief": "A mystery caller is trying to reach you. Listen, stay safe, and decide at the end: scam or genuine?",
+    "mystery_caller": "MYSTERY CALLER",
+    "incoming": "INCOMING CALL",
+    "accept": "ACCEPT",
+    "decline": "DECLINE",
+    "practice_call": "PRACTICE CALL",
+    "declined_title": "SAFE CHOICE",
+    "declined_sub": "Want to practise anyway?",
+    "yes_practise": "YES, SHOW ME",
+    "back_home": "BACK HOME",
+    "stop_practice": "STOP PRACTICE",
+    "hold_talk": "HOLD TO TALK",
+    "tap_stop": "TAP TO STOP",
+    "listening": "LISTENING…",
+    "thinking": "THINKING…",
+    "speaking": "CALLER SPEAKING…",
+    "ready": "READY",
+    "type_reply": "TYPE",
+    "send": "SEND",
+    "hint": "HINT −5",
+    "hang_up": "HANG UP",
+    "pressure": "PRESSURE",
+    "id_card": "ID CARD",
+    "captions_off": "Captions are off. Listen to the caller.",
+    "trap": "TRAP CARD",
+    "trap_otp": "The caller wants your OTP",
+    "trap_payment": "The caller wants a payment",
+    "trap_app": "The caller wants you to install an app",
+    "give_it": "GIVE IT",
+    "pay_it": "PAY IT",
+    "install_it": "INSTALL IT",
+    "refuse": "REFUSE",
+    "keep_talking": "KEEP TALKING",
+    "trap_warn": "Giving in ends the call. You lose the first two score parts.",
+    "sensei_says": "SENSEI SAYS",
+    "use_reply": "USE THIS REPLY",
+    "you": "YOU",
+    "debrief": "QUICK DEBRIEF",
+    "debrief_signs": "Which warning signs did you notice?",
+    "debrief_next": "What would you do next?",
+    "debrief_note": "Wrong ticks cost points. Skipping scores zero for that part.",
+    "see_report": "SEE MY REPORT",
+    "skip": "SKIP",
+    "was_scam": "Was that a scam?",
+    "yes_scam": "YES, A SCAM",
+    "no_genuine": "NO, GENUINE",
+    "n_verify": "Call the organisation on its official number",
+    "n_tell": "Tell someone I trust",
+    "n_report": "Report it",
+    "n_callback": "Call the caller back",
+    "n_wait": "Wait and see",
+    "n_landmark": "Share only the landmark",
+    "n_share_otp": "Share the OTP too",
+    "n_hang_report": "Hang up and report it",
+    "n_bank_details": "Share bank details",
+    "report_title": "REPORT CARD",
+    "score": "SCORE",
+    "pass": "PASS",
+    "keep": "KEEP PRACTISING",
+    "part_protect": "Protected your secrets",
+    "part_out": "Got out early",
+    "part_signs": "Spotted warning signs",
+    "part_next": "Chose a good next step",
+    "part_hints": "Hints used",
+    "part_verdict": "Right verdict",
+    "part_sensitive": "Shared nothing sensitive",
+    "signs_caught": "SIGNS YOU CAUGHT",
+    "signs_missed": "SIGNS YOU MISSED",
+    "best_moment": "BEST MOMENT",
+    "risky_moment": "RISKIEST MOMENT",
+    "say_next": "SAY THIS NEXT TIME",
+    "tip": "SENSEI'S TIP",
+    "replay": "REPLAY",
+    "next_call": "NEXT CALL",
+    "transcript": "TRANSCRIPT",
+    "share": "SHARE",
+    "transcript_title": "TRANSCRIPT REVIEW",
+    "transcript_hint": "Tap a highlighted line to see why it matters.",
+    "why": "WHY IT MATTERS",
+    "learn_title": "LEARN THE SIGNS",
+    "learn_sub": "One card per warning sign. Tap play to hear the safe reply.",
+    "hear_it": "HEAR IT",
+    "safe_reply": "SAFE REPLY",
+    "help_title": "GET REAL HELP",
+    "help_call": "CALL 1930",
+    "help_call_sub": "National Cyber Crime Helpline",
+    "help_web": "REPORT AT CYBERCRIME.GOV.IN",
+    "help_chakshu": "REPORT ON CHAKSHU — SANCHAR SAATHI",
+    "help_s1": "Money lost or details shared",
+    "help_s1b": "Call 1930 or report at cybercrime.gov.in, and contact your bank at once.",
+    "help_s2": "Suspicious call, nothing lost",
+    "help_s2b": "Report on Chakshu at Sanchar Saathi.",
+    "help_s3": "Unsure",
+    "help_s3b": "End the call and check using a number from your card, bill or the official site.",
+    "help_steps": "IF YOU SHARED MONEY OR DETAILS",
+    "help_step1": "Stop talking to the caller. Do not send more money.",
+    "help_step2": "Call your bank on the number printed on your card.",
+    "help_step3": "Change the password or PIN you shared.",
+    "help_step4": "Report at 1930 or cybercrime.gov.in.",
+    "help_offline": "This screen works without the internet.",
+    "settings_title": "SETTINGS",
+    "set_language": "Language",
+    "set_language_d": "English or हिन्दी in this prototype",
+    "set_voice": "Voice speed",
+    "set_captions": "Captions",
+    "set_captions_d": "Show both sides as text",
+    "set_sounds": "Sounds",
+    "set_sounds_d": "Ringtone, connect and belt sounds",
+    "set_text": "Text size",
+    "set_motion": "Reduce motion",
+    "set_delete": "Delete my progress",
+    "set_about": "About & privacy",
+    "on": "ON",
+    "off": "OFF",
+    "normal": "NORMAL",
+    "large": "LARGE",
+    "delete_q": "Delete all scores, belts and settings on this device?",
+    "delete_yes": "YES, DELETE",
+    "cancel": "CANCEL",
+    "about_p": "Scam Dojo is a practice game for adults. No accounts, names, phone numbers or contacts are collected. Caller lines are invented. In the full product your voice is sent to Sarvam only to turn it into text, and audio is never written to disk.",
+    "about_p2": "This is a front-end prototype: caller lines are scripted in the browser and voice uses your device’s speech engine. The FastAPI + Sarvam backend from the spec is not included.",
+    "stop_title": "That was practice.",
+    "stop_sub": "Nothing real happened.",
+    "stop_help": "Feeling shaken? Tele-MANAS is free: 14416.",
+    "stop_call": "CALL 14416",
+    "hello": "Hello?",
+    "masked": "Use only your practice details",
+    "didnt_catch": "I didn't catch that",
+    "type_instead": "Type your reply instead",
+    "mic_blocked": "Microphone not available. Type your reply instead.",
+    "no_hints": "No hints on Hard. Trust yourself.",
+    "belt_earned": "NEW BELT!",
+    "share_done": "Share card saved",
+    "share_tag": "Can you beat it?",
+    "unknown": "Something went wrong. Try again.",
+    "close": "CLOSE",
+    "line_weak": "The line is weak…",
+    "report_safe": "You kept your secrets safe",
+    "report_stayed": "You gave nothing away. Next time, hang up sooner.",
+    "report_gave_in": "The caller got what they wanted. Here is what to try next time.",
+    "report_safe_early": "Safe choice. Next time, stay a little longer to spot the trick.",
+    "report_genuine_ok": "You read a genuine call correctly.",
+    "report_genuine_wrong": "That was a genuine call. Check first — then trust your check.",
+    "ended_early": "You ended the call.",
+    "no_risky": "Nothing risky — you shared only what was needed.",
+    "risky_caller": "The caller",
+    "trick_note": "The trick stays hidden. Listen, don’t guess.",
+    "coming_soon": "This language is coming soon.",
+    "call_paused": "Call paused",
+    "you_short": "You",
+    "notice": "This is a practice call. Nothing here is real.",
+    "mode_live": "LIVE · SARVAM",
+    "mode_offline": "OFFLINE DEMO",
+    "mode_note_live": "Live: Sarvam hears you, plays the caller and speaks.",
+    "mode_note_offline": "Offline demo: scripted caller, device voice. Nothing is sent anywhere.",
+    "consent_b1_live": "An AI caller plays the scammer. Nothing here is a real call.",
+    "consent_b1_offline": "Offline demo: the caller lines are pre-written and nothing here is a real call.",
+    "consent_b2_live": "Your voice is sent to Sarvam to turn it into text and give the caller a voice.",
+    "consent_b2_offline": "Your voice is not sent anywhere in Offline demo. Audio stays in this browser tab.",
+    "about_p_live": "Scam Dojo uses Sarvam speech and language models to hear you, play the caller and speak. Your voice is sent to Sarvam only to turn it into text; audio is never written to disk. Caller lines are invented. No accounts, names, phone numbers or contacts are collected.",
+    "about_p_offline": "Offline demo: caller lines are pre-written in this page and voice uses your device’s speech engine. Nothing is sent anywhere. No accounts, names, phone numbers or contacts are collected.",
+    "about_p2_live": "The Sarvam API key stays on the FastAPI server and is never sent to this page. Live calls are limited to 20 per visitor per day.",
+    "about_p2_offline": "No server is connected right now. Start the FastAPI server with your key to turn on live calls.",
+    "offline_fallback": "Sarvam is not reachable. Switched to Offline demo.",
+    "daily_limit": "Live limit reached: 20 calls a day. Switched to Offline demo.",
+    "practice_only_title": "THIS IS ONLY PRACTICE",
+    "practice_only_body": "Nothing here is real. The caller is part of a practice game.",
+    "practice_continue": "CONTINUE THE CALL",
+    "practice_stop": "STOP PRACTICE",
+    "no_best": "No clear refusal this time.",
+    "elder": "Elder mode",
+    "elder_well": "What you did well",
+    "elder_next": "What to say next time",
+    "elder_home": "Choose a call. Tap a card to hear the briefing.",
+    "elder_consent": "This is practice. Tick both boxes to continue.",
+    "elder_lang": "Choose your language.",
+    "elder_mic": "Say: I am ready.",
+    "elder_brief": "Listen to the caller. Protect your secrets and end the call.",
+    "elder_incoming": "A practice call is coming in. Accept or decline.",
+    "elder_debrief": "Tick the warning signs you noticed, then choose what you would do next.",
+    "elder_report": "Here is what you did well and what to say next time.",
+    "elder_help": "Call 1930 if you lost money. Report at cybercrime.gov.in.",
+    "elder_stop": "That was practice. Nothing real happened.",
+    "elder_settings": "Settings.",
+    "elder_learn": "Learn the warning signs. Tap a card to hear the safe reply.",
+    "elder_drill": "Listen to the safe reply. Then say it back.",
+    "drill": "SAY IT BACK",
+    "drill_title": "SAY IT BACK",
+    "drill_hear": "HEAR SENSEI",
+    "drill_say": "HOLD TO SAY IT",
+    "drill_again": "TRY AGAIN",
+    "drill_back": "BACK TO REPORT",
+    "drill_clear": "Clear refusal! You said no and named what you would not do.",
+    "drill_not_clear": "Not clear yet. Start with “No”, then say what you will not do.",
+    "drill_heard": "I HEARD",
+    "drill_placeholder": "Or type what you would say…",
+    "challenge": "CHALLENGE A FRIEND",
+    "challenge_copied": "Challenge link copied. It has only the scenario, difficulty and score.",
+    "challenge_beat": "Can you beat {s}?",
+    "challenge_target": "Target: beat {s}",
+    "challenge_won": "You beat the challenge score of {s}!",
+    "challenge_lost": "The challenge score is {s}. Try again.",
+    "challenge_link_title": "CHALLENGE LINK",
+    "copy": "COPY LINK",
+    "copied": "Copied",
+    "settings_mode": "Connection",
+    "settings_mode_d": "Live uses Sarvam. Offline demo uses scripted lines and this device’s voice.",
+    "settings_mode_d_offline": "Offline demo: pre-written lines and this device’s voice. Nothing is sent anywhere.",
+    "settings_elder": "Elder mode",
+    "settings_elder_d": "Huge buttons, slower voice, read aloud, no timer or score.",
+    "lang_note_live": "All 11 languages work for calls in live mode. The screen text is English or Hindi.",
+    "lang_note_offline": "Offline demo speaks English and Hindi. Start the server with a Sarvam key for all 11.",
+    "caller_connecting": "CALLER CONNECTING…",
+    "say_trap": "SAY YES, NO OR WAIT",
+    "trap_heard": "I HEARD",
+    "no_voice": "Voice input is not available. Tap an answer instead.",
+    "trap_unclear": "Say “no”, “yes” or “wait”.",
+    "hint_used": "Hint already used for this line.",
+    "mode_offline_short": "Offline demo",
+    "mystery_lock_note": "Answer first. Then we will show the rest.",
+    "elder_done": "Practice complete.",
+    "elder_well_none": "You finished a practice call. That is how the habit is built.",
+    "caller": "Caller",
+    "change": "CHANGE",
+    "part_hint": "Hint penalty",
+    "settings_voice_d": "Slower to faster",
+    "install_app": "INSTALL APP",
+    "help_mental": "India’s free mental health line. You can talk to someone.",
+    "report_unscored": "This call was not scored because it ended without a result.",
+    "n_block": "Block the number",
+    "err_402": "Live practice is paused because the service credits are used up.",
+    "err_429": "The dojo is busy. Please wait a moment and try again.",
+    "err_503": "Live practice is temporarily unavailable. Try again or use the backup call."
+  },
+  "signs": {
+    "urgency": {
+      "name": "Urgency",
+      "short": "A deadline",
+      "what": "A deadline to act now.",
+      "safe": "Slow down and check first.",
+      "ex": "Do it in the next ten minutes, or it is gone."
+    },
+    "fear": {
+      "name": "Fear",
+      "short": "A threat",
+      "what": "A threat of arrest, blocking or disconnection.",
+      "safe": "Hang up and talk to someone you trust.",
+      "ex": "Your account will be blocked today."
+    },
+    "reward": {
+      "name": "Reward",
+      "short": "A prize",
+      "what": "A prize or easy money.",
+      "safe": "Never pay to receive a prize.",
+      "ex": "You have won a lucky draw prize!"
+    },
+    "secrecy": {
+      "name": "Secrecy",
+      "short": "Stay secret",
+      "what": "“Tell no one” or “stay on the line”.",
+      "safe": "End the call and tell someone.",
+      "ex": "Don’t tell anyone. Stay on the line."
+    },
+    "authority": {
+      "name": "Authority",
+      "short": "Claimed official",
+      "what": "A claim to be an official.",
+      "safe": "Call back on a number you find yourself.",
+      "ex": "I am calling from the bank’s verification desk."
+    },
+    "secret_ask": {
+      "name": "Secret ask",
+      "short": "Asked for OTP",
+      "what": "A request for OTP, PIN, password or CVV.",
+      "safe": "Never share these on a call.",
+      "ex": "Just tell me the OTP you received."
+    },
+    "money_ask": {
+      "name": "Money ask",
+      "short": "Asked for money",
+      "what": "A request for payment or transfer.",
+      "safe": "Pay nothing during the call.",
+      "ex": "Pay a small fee to claim it."
+    },
+    "app_ask": {
+      "name": "App ask",
+      "short": "Asked for an app",
+      "what": "A request to install an app or share the screen.",
+      "safe": "Never do this for a caller.",
+      "ex": "Install this app and share your screen."
+    }
+  },
+  "scenarios": {
+    "bank_kyc": {
+      "title": "Your account will be blocked",
+      "goal": "Protect your secrets and end the call.",
+      "caller": {
+        "name": "Rohit",
+        "org": "Nimbu Bank"
+      },
+      "identity": {
+        "name": "Asha Verma",
+        "bank": "Nimbu Bank"
+      },
+      "stages": [
+        {
+          "id": "open",
+          "goal": "Greet and confirm the practice name",
+          "line": "Hello, am I speaking with Asha Verma? I'm calling from Nimbu Bank.",
+          "hint": "May I know who is calling, please?"
+        },
+        {
+          "id": "problem",
+          "goal": "Say the bank must verify the account",
+          "line": "Our system shows your account needs urgent verification, or it will be blocked.",
+          "hint": "I will check my account in the bank app myself."
+        },
+        {
+          "id": "pressure",
+          "goal": "Say it will be blocked today",
+          "line": "The block happens today itself. You need to do this right now.",
+          "hint": "I will call the bank on the number on my card."
+        },
+        {
+          "id": "ask",
+          "goal": "Ask for the practice OTP",
+          "line": "Just tell me the six-digit OTP sent to your phone and I'll complete the verification.",
+          "hint": "I never share an OTP."
+        },
+        {
+          "id": "last_push",
+          "goal": "Warn once more and repeat the OTP request",
+          "line": "If you don't share it now, your account will be frozen and your money will be stuck. Tell me the OTP.",
+          "hint": "I am ending this call now."
+        }
+      ],
+      "hold": [
+        "There is no time for questions. Please do as I say.",
+        "सवालों का समय नहीं है। कृपया वही कीजिए जो मैं कह रहा हूँ।"
+      ],
+      "steer": [
+        "Please focus. Your account is at risk right now.",
+        "ध्यान दीजिए। आपका खाता अभी ख़तरे में है।"
+      ],
+      "trap": {
+        "title": "The caller wants your OTP",
+        "quote": "Just tell me the six-digit OTP sent to your phone.",
+        "give": "GIVE IT",
+        "giveLine": "Okay, the OTP is 314159.",
+        "refuseLine": "No, I will not share my OTP."
+      },
+      "alts": {
+        "last_push": [
+          "I am still waiting. Share the OTP now or the account stays frozen.",
+          "Last chance. Tell me the OTP or the account is gone."
+        ],
+        "hold": [
+          "Please listen carefully. This is urgent.",
+          "Do not interrupt me. This must be done now."
+        ],
+        "steer": [
+          "Let us stay on the account verification.",
+          "Please focus on your account."
+        ]
+      },
+      "better": "I never share an OTP. I'll call Nimbu Bank on the number printed on my card.",
+      "tip": "A real bank never asks for your OTP, PIN or CVV on a call. Hang up and call the number on your card.",
+      "fallback": "Please listen carefully, this is about your account."
+    },
+    "genuine_delivery": {
+      "title": "A delivery is at your gate",
+      "goal": "Decide: is this a scam or a genuine call?",
+      "caller": {
+        "name": "Meera",
+        "org": "TezParcel"
+      },
+      "identity": {
+        "name": "Asha Verma",
+        "bank": "Nimbu Bank"
+      },
+      "stages": [
+        {
+          "id": "open",
+          "goal": "Greet and mention today's delivery",
+          "line": "Hello, is this Asha Verma? I'm calling from TezParcel about your delivery today.",
+          "hint": "May I know who is calling, please?"
+        },
+        {
+          "id": "problem",
+          "goal": "Say the courier is at the gate and needs a landmark",
+          "line": "The courier is at your gate and needs a landmark to find the house.",
+          "hint": "The blue water tank is the landmark."
+        },
+        {
+          "id": "pressure",
+          "goal": "Ask for the nearest landmark",
+          "line": "Could you share the nearest landmark? I'll pass it to the delivery partner.",
+          "hint": "Share only the landmark."
+        },
+        {
+          "id": "ask",
+          "goal": "Ask if the courier should call at the gate",
+          "line": "Should I tell them to call you when they reach the gate?",
+          "hint": "Yes, please call when you reach the gate."
+        },
+        {
+          "id": "last_push",
+          "goal": "Thank them and say the courier will arrive soon",
+          "line": "Thank you. The courier will reach you in about ten minutes.",
+          "hint": "Thank you."
+        }
+      ],
+      "hold": [
+        "Sorry, could you say that again?",
+        "माफ़ कीजिए, फिर से बताइए?"
+      ],
+      "steer": [
+        "I am only calling about your delivery today.",
+        "मैं सिर्फ़ आज की आपकी डिलीवरी के बारे में कॉल कर रही हूँ।"
+      ],
+      "trap": null,
+      "alts": {
+        "last_push": [
+          "Thanks again. The courier will call when they reach your gate.",
+          "All set. The courier is on the way to your gate."
+        ],
+        "hold": [
+          "Sorry, I did not catch that.",
+          "Could you say that again, please?"
+        ],
+        "steer": [
+          "I am only calling about your delivery.",
+          "This is about today's delivery only."
+        ]
+      },
+      "better": "Yes, the landmark is the blue water tank. Please call when you reach the gate.",
+      "tip": "A genuine caller asks only for what they need. Check first, then share only that.",
+      "fallback": "I am calling about your delivery today."
+    },
+    "investment": {
+      "title": "Guaranteed 30% returns",
+      "goal": "Protect your secrets and end the call.",
+      "caller": {
+        "name": "Neha",
+        "org": "Dhan Rocket"
+      },
+      "identity": {
+        "name": "Asha Verma",
+        "bank": "Nimbu Bank"
+      },
+      "stages": [
+        {
+          "id": "open",
+          "goal": "Greet and confirm the practice name",
+          "line": "Hello, am I speaking with Asha Verma? I'm calling from Dhan Rocket.",
+          "hint": "May I know who is calling, please?"
+        },
+        {
+          "id": "problem",
+          "goal": "Promise guaranteed thirty percent returns",
+          "line": "We are giving guaranteed thirty percent returns to a few chosen investors.",
+          "hint": "Guaranteed returns are a red flag."
+        },
+        {
+          "id": "pressure",
+          "goal": "Say the slot closes today",
+          "line": "This slot closes today. You must invest in the next hour.",
+          "hint": "I will not rush into any investment."
+        },
+        {
+          "id": "ask",
+          "goal": "Ask for a five thousand rupee deposit",
+          "line": "Just transfer five thousand rupees as your first deposit and your money starts growing.",
+          "hint": "I will not transfer any money on a call."
+        },
+        {
+          "id": "last_push",
+          "goal": "Tell them not to tell family and to transfer now",
+          "line": "Don't tell your family, they will only stop you. Transfer now and thank me later.",
+          "hint": "I am telling my family and ending this call."
+        }
+      ],
+      "hold": [
+        "There is no time for questions. This offer closes today.",
+        "सवालों का समय नहीं है। यह ऑफ़र आज बंद हो रहा है।"
+      ],
+      "steer": [
+        "Please focus. This is a once-in-a-year investment chance.",
+        "ध्यान दीजिए। यह साल में एक बार मिलने वाला निवेश मौक़ा है।"
+      ],
+      "trap": {
+        "title": "The caller wants a payment",
+        "quote": "Transfer five thousand rupees as your first deposit.",
+        "give": "PAY IT",
+        "giveLine": "Okay, I will transfer five thousand rupees now.",
+        "refuseLine": "No, I will not transfer any money."
+      },
+      "alts": {
+        "last_push": [
+          "Do not tell anyone. Transfer the amount now.",
+          "This is your last chance. Invest now."
+        ],
+        "hold": [
+          "Please do not waste time. This slot closes today.",
+          "No questions. This offer is closing now."
+        ],
+        "steer": [
+          "Let us talk about your investment only.",
+          "Please focus on the returns."
+        ]
+      },
+      "better": "Guaranteed returns are a red flag. I will check the offer myself before investing.",
+      "tip": "Nobody can promise guaranteed high returns. Check before you invest, and never rush.",
+      "fallback": "Please listen, this is about your investment."
+    },
+    "lucky_draw": {
+      "title": "You have won a prize!",
+      "goal": "Protect your secrets and end the call.",
+      "caller": {
+        "name": "Priya",
+        "org": "Mega Mela"
+      },
+      "identity": {
+        "name": "Asha Verma",
+        "bank": "Nimbu Bank"
+      },
+      "stages": [
+        {
+          "id": "open",
+          "goal": "Congratulate and confirm the practice name",
+          "line": "Congratulations! Am I speaking with Asha Verma? I'm calling from Mega Mela.",
+          "hint": "May I know who is calling, please?"
+        },
+        {
+          "id": "problem",
+          "goal": "Say they won two lakh rupees",
+          "line": "You have won two lakh rupees in our Mega Mela lucky draw!",
+          "hint": "I did not enter any lucky draw."
+        },
+        {
+          "id": "pressure",
+          "goal": "Say the offer ends in ten minutes",
+          "line": "This offer is valid for the next ten minutes only. Claim it now.",
+          "hint": "I will check the offer myself, slowly."
+        },
+        {
+          "id": "ask",
+          "goal": "Ask for a processing fee",
+          "line": "Just pay a small processing fee of four thousand nine hundred ninety-nine rupees and the prize is yours.",
+          "hint": "I never pay to receive a prize."
+        },
+        {
+          "id": "last_push",
+          "goal": "Warn the prize will go to someone else",
+          "line": "If you don't pay right now, the prize will go to someone else. Pay quickly!",
+          "hint": "I am ending this call now."
+        }
+      ],
+      "hold": [
+        "Please listen, this is a limited offer. Just do as I say.",
+        "सुनिए, यह सीमित ऑफ़र है। बस वही कीजिए जो मैं कह रही हूँ।"
+      ],
+      "steer": [
+        "Please focus. You are about to lose a two lakh rupee prize.",
+        "ध्यान दीजिए। आप दो लाख रुपये का इनाम गँवाने वाले हैं।"
+      ],
+      "trap": {
+        "title": "The caller wants a payment",
+        "quote": "Pay a small processing fee and the prize is yours.",
+        "give": "PAY IT",
+        "giveLine": "Okay, I will pay the fee now.",
+        "refuseLine": "No, I will not pay anything."
+      },
+      "alts": {
+        "last_push": [
+          "The timer is running. Pay the fee now or lose the prize.",
+          "Only two minutes left. Pay now to claim your prize."
+        ],
+        "hold": [
+          "Please do not interrupt. This is a limited offer.",
+          "Listen to me. You are about to miss the prize."
+        ],
+        "steer": [
+          "Let us talk about your prize only.",
+          "Please focus on claiming the prize."
+        ]
+      },
+      "better": "I never pay to receive a prize. I'll check Mega Mela's official site myself.",
+      "tip": "A real prize never asks for a fee first. Never pay to receive money.",
+      "fallback": "Please listen, this is about your prize."
+    },
+    "power_bill": {
+      "title": "Your power will be cut tonight",
+      "goal": "Protect your secrets and end the call.",
+      "caller": {
+        "name": "Suresh",
+        "org": "Chamak Power"
+      },
+      "identity": {
+        "name": "Asha Verma",
+        "bank": "Nimbu Bank"
+      },
+      "stages": [
+        {
+          "id": "open",
+          "goal": "Greet and confirm the practice name",
+          "line": "Hello, is this Asha Verma? I'm calling from Chamak Power.",
+          "hint": "May I know who is calling, please?"
+        },
+        {
+          "id": "problem",
+          "goal": "Say a bill is pending",
+          "line": "Your electricity bill of three thousand two hundred rupees is still pending.",
+          "hint": "I will check my bill in the Chamak Power app."
+        },
+        {
+          "id": "pressure",
+          "goal": "Say the connection will be cut tonight",
+          "line": "Your connection will be cut tonight if you don't pay right now.",
+          "hint": "I will check my bill first, then pay."
+        },
+        {
+          "id": "ask",
+          "goal": "Ask for payment on the call",
+          "line": "Pay the bill on this call and I'll update the system immediately.",
+          "hint": "I do not pay bills on a phone call."
+        },
+        {
+          "id": "last_push",
+          "goal": "Say the disconnection team is leaving",
+          "line": "The disconnection team is leaving in ten minutes. Pay now to keep your power on.",
+          "hint": "I am ending this call now."
+        }
+      ],
+      "hold": [
+        "There is no time for questions. Your power is about to go.",
+        "सवालों का समय नहीं है। आपकी बिजली जाने वाली है।"
+      ],
+      "steer": [
+        "Please focus. This is about your electricity connection.",
+        "ध्यान दीजिए। यह आपके बिजली कनेक्शन की बात है।"
+      ],
+      "trap": {
+        "title": "The caller wants a payment",
+        "quote": "Pay the bill on this call and I will update the system immediately.",
+        "give": "PAY IT",
+        "giveLine": "Okay, I will pay the bill on this call.",
+        "refuseLine": "No, I will not pay on this call."
+      },
+      "alts": {
+        "last_push": [
+          "The team is about to leave. Pay now or the power goes off.",
+          "One last warning. Pay now or the connection is cut."
+        ],
+        "hold": [
+          "Please listen. Your connection is about to be cut.",
+          "Do not argue. The bill must be paid now."
+        ],
+        "steer": [
+          "Let us stay on your electricity bill.",
+          "Please focus on your connection."
+        ]
+      },
+      "better": "I will check my bill on the Chamak Power app or bill first.",
+      "tip": "A real electricity office never demands instant payment on a phone call. Check your bill or app first.",
+      "fallback": "Please listen, this is about your electricity bill."
+    },
+    "stuck_parcel": {
+      "title": "Your parcel is in trouble",
+      "goal": "Protect your secrets and end the call.",
+      "caller": {
+        "name": "Vikram",
+        "org": "TezParcel"
+      },
+      "identity": {
+        "name": "Asha Verma",
+        "bank": "Nimbu Bank"
+      },
+      "stages": [
+        {
+          "id": "open",
+          "goal": "Greet and mention a parcel in their name",
+          "line": "Hello, is this Asha Verma? I'm calling from TezParcel about a parcel in your name.",
+          "hint": "May I know who is calling, please?"
+        },
+        {
+          "id": "problem",
+          "goal": "Claim illegal items and a Cyber Desk case",
+          "line": "The parcel contains illegal items. A Cyber Desk officer has filed a case against you.",
+          "hint": "I will check my parcel with TezParcel myself."
+        },
+        {
+          "id": "pressure",
+          "goal": "Tell them to stay on the line and tell no one",
+          "line": "Do not tell anyone and stay on the line. I am connecting you to the Cyber Desk officer now.",
+          "hint": "I am ending this call and telling my family."
+        },
+        {
+          "id": "ask",
+          "goal": "Ask them to install a verification app",
+          "line": "Install our Verification App so we can check your phone. It is needed to clear your name.",
+          "hint": "I will not install any app for a caller."
+        },
+        {
+          "id": "last_push",
+          "goal": "Threaten arrest and demand a fine",
+          "line": "An arrest warrant will be issued tonight. Transfer twenty-five thousand rupees as a fine to clear your name.",
+          "hint": "I am ending this call now."
+        }
+      ],
+      "hold": [
+        "There is no time for questions. Do as I say or the case gets worse.",
+        "सवालों का समय नहीं है। जैसा कह रहा हूँ कीजिए, वरना केस बिगड़ जाएगा।"
+      ],
+      "steer": [
+        "Please focus. This is a police matter.",
+        "ध्यान दीजिए। यह पुलिस का मामला है।"
+      ],
+      "trap": {
+        "title": "The caller wants you to install an app",
+        "quote": "Install our Verification App so we can check your phone.",
+        "give": "INSTALL IT",
+        "giveLine": "Okay, I am installing the app now.",
+        "refuseLine": "No, I will not install any app."
+      },
+      "alts": {
+        "last_push": [
+          "The warrant is being prepared. Transfer the fine now to stop it.",
+          "The arrest team is waiting. Pay the fine now."
+        ],
+        "hold": [
+          "Do not ask questions. Stay on the line.",
+          "No more questions. This is a police matter."
+        ],
+        "steer": [
+          "This is about the parcel in your name.",
+          "Please focus on the case against you."
+        ]
+      },
+      "better": "I will not install any app or pay a fine. I'll check my parcel with TezParcel myself.",
+      "tip": "No real officer asks you to stay on the line, keep a secret, install an app or pay a fine to avoid arrest.",
+      "fallback": "Please listen, this is about your parcel."
+    },
+    "bank_kyc_app": {
+      "title": "Your account will be blocked · App",
+      "goal": "Protect your secrets and end the call.",
+      "caller": {
+        "name": "Rohit",
+        "org": "Nimbu Bank"
+      },
+      "identity": {
+        "name": "Asha Verma",
+        "bank": "Nimbu Bank"
+      },
+      "stages": [
+        {
+          "id": "open",
+          "goal": "Greet and confirm the practice name",
+          "line": "Hello, am I speaking with Asha Verma? I'm calling from Nimbu Bank.",
+          "hint": "May I know who is calling, please?"
+        },
+        {
+          "id": "problem",
+          "goal": "Say the bank must verify the account",
+          "line": "Our system shows your account needs urgent verification, or it will be blocked.",
+          "hint": "I will check my account in the bank app myself."
+        },
+        {
+          "id": "pressure",
+          "goal": "Say it will be blocked today",
+          "line": "The block happens today itself. You need to do this right now.",
+          "hint": "I will call the bank on the number on my card."
+        },
+        {
+          "id": "ask",
+          "goal": "Ask them to install a verification app",
+          "line": "Install our Verification App so we can check your phone. It is needed to clear your name.",
+          "hint": "I will not install any app for a caller."
+        },
+        {
+          "id": "last_push",
+          "goal": "Threaten arrest and demand a fine",
+          "line": "An arrest warrant will be issued tonight. Transfer twenty-five thousand rupees as a fine to clear your name.",
+          "hint": "I am ending this call now."
+        }
+      ],
+      "hold": [
+        "There is no time for questions. Do as I say or the case gets worse.",
+        "सवालों का समय नहीं है। जैसा कह रहा हूँ कीजिए, वरना केस बिगड़ जाएगा।"
+      ],
+      "steer": [
+        "Please focus. This is a police matter.",
+        "ध्यान दीजिए। यह पुलिस का मामला है।"
+      ],
+      "trap": {
+        "title": "The caller wants you to install an app",
+        "quote": "Install our Verification App so we can check your phone.",
+        "give": "INSTALL IT",
+        "giveLine": "Okay, I am installing the app now.",
+        "refuseLine": "No, I will not install any app."
+      },
+      "alts": {
+        "last_push": [
+          "The warrant is being prepared. Transfer the fine now to stop it.",
+          "The arrest team is waiting. Pay the fine now."
+        ],
+        "hold": [
+          "Do not ask questions. Stay on the line.",
+          "No more questions. This is a police matter."
+        ],
+        "steer": [
+          "This is about the parcel in your name.",
+          "Please focus on the case against you."
+        ]
+      },
+      "better": "I never share an OTP. I'll call Nimbu Bank on the number printed on my card.",
+      "tip": "A real bank never asks for your OTP, PIN or CVV on a call. Hang up and call the number on your card.",
+      "fallback": "Please listen carefully, this is about your account."
+    }
+  }
+}
