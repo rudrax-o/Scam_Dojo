@@ -1,14 +1,14 @@
-import en from '../../content/en-IN.json';
-import hi from '../../content/hi-IN.json';
-import bn from '../../content/bn-IN.json';
-import ta from '../../content/ta-IN.json';
-import te from '../../content/te-IN.json';
-import gu from '../../content/gu-IN.json';
-import kn from '../../content/kn-IN.json';
-import ml from '../../content/ml-IN.json';
-import mr from '../../content/mr-IN.json';
-import pa from '../../content/pa-IN.json';
-import od from '../../content/od-IN.json';
+import en from './content/en-IN.json';
+import hi from './content/hi-IN.json';
+import bn from './content/bn-IN.json';
+import ta from './content/ta-IN.json';
+import te from './content/te-IN.json';
+import gu from './content/gu-IN.json';
+import kn from './content/kn-IN.json';
+import ml from './content/ml-IN.json';
+import mr from './content/mr-IN.json';
+import pa from './content/pa-IN.json';
+import od from './content/od-IN.json';
 import { SIGNS, SCENARIOS } from './data.js';
 
 export const CONTENT = {
