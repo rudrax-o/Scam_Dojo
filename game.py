@@ -22,7 +22,7 @@ except ImportError:  # uvicorn --app-dir server
     import safety
 
 ROOT = Path(__file__).resolve().parent
-SCENARIO_DIR = ROOT / "scenarios"
+SCENARIO_DIR = ROOT
 TTL_SECONDS = int(os.environ.get("CALL_TTL_MINUTES", "30")) * 60
 
 SCENARIOS: Dict[str, Dict[str, Any]] = {}
@@ -73,18 +73,22 @@ def _load() -> None:
     global SCENARIOS, ORDER, SIGNS
     if SCENARIOS:
         return
-    for p in sorted(SCENARIO_DIR.glob("*.json")):
-        if p.name.startswith("_"):
-            continue
-        data = json.loads(p.read_text(encoding="utf-8"))
-        SCENARIOS[data["id"]] = data
     order_file = SCENARIO_DIR / "_order.json"
     if order_file.exists():
         meta = json.loads(order_file.read_text(encoding="utf-8"))
-        ORDER = list(meta.get("order") or SCENARIOS.keys())
+        ORDER = list(meta.get("order") or [])
         SIGNS = meta.get("signs") or {}
     else:
-        ORDER = list(SCENARIOS.keys())
+        ORDER = []
+
+    for sid in ORDER:
+        scenario_file = SCENARIO_DIR / f"{sid}.json"
+        if not scenario_file.exists():
+            raise FileNotFoundError(f"Missing scenario file: {scenario_file}")
+        data = json.loads(scenario_file.read_text(encoding="utf-8"))
+        if data.get("id") != sid:
+            raise ValueError(f"Scenario ID mismatch in {scenario_file}")
+        SCENARIOS[sid] = data
 
 
 _load()

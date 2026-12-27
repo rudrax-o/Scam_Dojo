@@ -16,6 +16,9 @@ import re
 import secrets
 import time
 import uuid
+from dotenv import load_dotenv
+
+load_dotenv()
 from contextlib import asynccontextmanager
 from datetime import date, timedelta
 from pathlib import Path
