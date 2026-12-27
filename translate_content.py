@@ -1,3 +1,4 @@
+```python
 """Translate content/en-IN.json into the other 9 Indian languages with Sarvam Translate.
 Run with SARVAM_API_KEY in the environment. Never writes the key to disk.
 """
