@@ -134,12 +134,16 @@ def main():
                 except Exception as e:
                     errors += 1
                     print(f"{lang}: FAILED batch: {type(e).__name__} {str(e)[:200]}")
-        if errors == 0 and done == total:
-    with open(target, "w", encoding="utf-8") as f:
-        json.dump(doc, f, ensure_ascii=False, indent=2)
-    print(f"{lang}: SUCCESS {done}/{total} -> {target}")
-else:
-    print(f"{lang}: INCOMPLETE {done}/{total}, errors={errors}. File not saved.")
+              if errors == 0 and done == total:
+            with open(target, "w", encoding="utf-8") as f:
+                json.dump(doc, f, ensure_ascii=False, indent=2)
+            print(f"{lang}: SUCCESS {done}/{total} -> {target}")
+        else:
+            print(
+                f"{lang}: INCOMPLETE {done}/{total}, "
+                f"errors={errors}. File not saved."
+            )
+
 
 if __name__ == "__main__":
     main()
