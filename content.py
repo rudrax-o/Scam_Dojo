@@ -7,7 +7,9 @@ from pathlib import Path
 from typing import Any, Dict
 
 ROOT = Path(__file__).resolve().parent
-CONTENT_DIR = Path(__import__("os").environ.get("SCAM_DOJO_CONTENT", str(ROOT.parent / "content")))
+CONTENT_DIR = Path(
+    __import__("os").environ.get("SCAM_DOJO_CONTENT", str(ROOT / "content"))
+)
 LANGUAGES = ["hi-IN", "bn-IN", "ta-IN", "te-IN", "gu-IN", "kn-IN", "ml-IN", "mr-IN", "pa-IN", "od-IN", "en-IN"]
 _cache: Dict[str, Dict[str, Any]] = {}
 
