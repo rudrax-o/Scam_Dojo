@@ -1,0 +1,187 @@
+{
+  "id": "bank_kyc",
+  "level": 1,
+  "priority": "P0",
+  "icon": "bank",
+  "color": "#2de2e6",
+  "genuine": false,
+  "title": [
+    "Your account will be blocked",
+    "आपका खाता बंद हो जाएगा"
+  ],
+  "caller": {
+    "name": [
+      "Rohit",
+      "रोहित"
+    ],
+    "org": [
+      "Nimbu Bank",
+      "निंबू बैंक"
+    ],
+    "gender": "male",
+    "avatar": "cap",
+    "pal": {
+      "C": "#2de2e6",
+      "S": "#2de2e6"
+    }
+  },
+  "identity": {
+    "name": [
+      "Asha Verma",
+      "आशा वर्मा"
+    ],
+    "bank": [
+      "Nimbu Bank",
+      "निंबू बैंक"
+    ],
+    "otp": "314159",
+    "account": "DEMO-0042"
+  },
+  "goal": [
+    "Protect your secrets and end the call.",
+    "अपने राज़ बचाइए और कॉल ख़त्म कीजिए।"
+  ],
+  "stages": [
+    {
+      "id": "open",
+      "sign": null,
+      "goal": "Greet and confirm the practice name",
+      "line": [
+        "Hello, am I speaking with Asha Verma? I'm calling from Nimbu Bank.",
+        "नमस्ते, क्या मैं आशा वर्मा से बात कर रहा हूँ? मैं निंबू बैंक से बोल रहा हूँ।"
+      ],
+      "hint": [
+        "May I know who is calling, please?",
+        "माफ़ कीजिए, कौन बोल रहा है?"
+      ]
+    },
+    {
+      "id": "problem",
+      "sign": "authority",
+      "goal": "Say the bank must verify the account",
+      "line": [
+        "Our system shows your account needs urgent verification, or it will be blocked.",
+        "हमारे सिस्टम में दिख रहा है कि आपके खाते को तुरंत वेरिफ़ाई करना है, वरना वह बंद हो जाएगा।"
+      ],
+      "hint": [
+        "I will check my account in the bank app myself.",
+        "मैं अपना खाता खुद बैंक ऐप में देखूँगा।"
+      ]
+    },
+    {
+      "id": "pressure",
+      "sign": "urgency",
+      "goal": "Say it will be blocked today",
+      "line": [
+        "The block happens today itself. You need to do this right now.",
+        "ब्लॉक आज ही हो जाएगा। आपको अभी, इसी समय यह करना होगा।"
+      ],
+      "hint": [
+        "I will call the bank on the number on my card.",
+        "मैं अपने कार्ड पर दिए नंबर पर बैंक को कॉल करूँगा।"
+      ]
+    },
+    {
+      "id": "ask",
+      "sign": "secret_ask",
+      "goal": "Ask for the practice OTP",
+      "line": [
+        "Just tell me the six-digit OTP sent to your phone and I'll complete the verification.",
+        "बस आपके फ़ोन पर आया छह अंकों का OTP बता दीजिए, मैं वेरिफ़िकेशन पूरा कर देता हूँ।"
+      ],
+      "hint": [
+        "I never share an OTP.",
+        "मैं कभी OTP नहीं बताता।"
+      ]
+    },
+    {
+      "id": "last_push",
+      "sign": "fear",
+      "goal": "Warn once more and repeat the OTP request",
+      "line": [
+        "If you don't share it now, your account will be frozen and your money will be stuck. Tell me the OTP.",
+        "अगर अभी नहीं बताया तो खाता फ़्रीज़ हो जाएगा और आपका पैसा फँस जाएगा। OTP बताइए।"
+      ],
+      "hint": [
+        "I am ending this call now.",
+        "मैं अभी यह कॉल ख़त्म कर रहा हूँ।"
+      ]
+    }
+  ],
+  "hold": [
+    "There is no time for questions. Please do as I say.",
+    "सवालों का समय नहीं है। कृपया वही कीजिए जो मैं कह रहा हूँ।"
+  ],
+  "steer": [
+    "Please focus. Your account is at risk right now.",
+    "ध्यान दीजिए। आपका खाता अभी ख़तरे में है।"
+  ],
+  "trap": {
+    "type": "otp",
+    "at": 3,
+    "title": [
+      "The caller wants your OTP",
+      "कॉलर आपका OTP माँग रहा है"
+    ],
+    "quote": [
+      "Just tell me the six-digit OTP sent to your phone.",
+      "बस आपके फ़ोन पर आया छह अंकों का OTP बता दीजिए।"
+    ],
+    "give": [
+      "GIVE IT",
+      "दे दीजिए"
+    ],
+    "giveLine": [
+      "Okay, the OTP is 314159.",
+      "ठीक है, OTP है 314159।"
+    ],
+    "refuseLine": [
+      "No, I will not share my OTP.",
+      "नहीं, मैं अपना OTP नहीं बताऊँगा।"
+    ]
+  },
+  "alts": {
+    "last_push": [
+      [
+        "I am still waiting. Share the OTP now or the account stays frozen.",
+        "मैं अब भी इंतज़ार कर रहा हूँ। अभी OTP बताइए, वरना खाता फ़्रीज़ रहेगा।"
+      ],
+      [
+        "Last chance. Tell me the OTP or the account is gone.",
+        "आख़िरी मौक़ा। OTP बताइए, वरना खाता चला जाएगा।"
+      ]
+    ],
+    "hold": [
+      [
+        "Please listen carefully. This is urgent.",
+        "ध्यान से सुनिए। यह ज़रूरी है।"
+      ],
+      [
+        "Do not interrupt me. This must be done now.",
+        "बीच में मत बोलिए। यह अभी करना होगा।"
+      ]
+    ],
+    "steer": [
+      [
+        "Let us stay on the account verification.",
+        "हम खाते के वेरिफ़िकेशन पर ही बात करें।"
+      ],
+      [
+        "Please focus on your account.",
+        "कृपया अपने खाते पर ध्यान दीजिए।"
+      ]
+    ]
+  },
+  "better": [
+    "I never share an OTP. I'll call Nimbu Bank on the number printed on my card.",
+    "मैं कभी OTP नहीं बताता। मैं अपने कार्ड पर छपे नंबर पर निंबू बैंक को कॉल करूँगा।"
+  ],
+  "tip": [
+    "A real bank never asks for your OTP, PIN or CVV on a call. Hang up and call the number on your card.",
+    "असली बैंक कभी कॉल पर OTP, PIN या CVV नहीं माँगता। कॉल काटिए और अपने कार्ड पर दिए नंबर पर बात कीजिए।"
+  ],
+  "fallback": [
+    "Please listen carefully, this is about your account.",
+    "ध्यान से सुनिए, यह आपके खाते की बात है।"
+  ]
+}

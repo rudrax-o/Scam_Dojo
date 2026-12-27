@@ -1,0 +1,205 @@
+{
+  "order": [
+    "bank_kyc",
+    "bank_kyc_app",
+    "lucky_draw",
+    "stuck_parcel",
+    "power_bill",
+    "investment",
+    "genuine_delivery"
+  ],
+  "signs": {
+    "urgency": {
+      "name": [
+        "Urgency",
+        "जल्दबाज़ी"
+      ],
+      "short": [
+        "A deadline",
+        "डेडलाइन"
+      ],
+      "icon": "clock",
+      "color": "#ffe600",
+      "what": [
+        "A deadline to act now.",
+        "अभी कुछ करने की डेडलाइन।"
+      ],
+      "safe": [
+        "Slow down and check first.",
+        "पहले रुकिए और जाँचिए।"
+      ],
+      "ex": [
+        "Do it in the next ten minutes, or it is gone.",
+        "अगले दस मिनट में कीजिए, वरना मौक़ा गया।"
+      ]
+    },
+    "fear": {
+      "name": [
+        "Fear",
+        "डर"
+      ],
+      "short": [
+        "A threat",
+        "धमकी"
+      ],
+      "icon": "warn",
+      "color": "#ff3355",
+      "what": [
+        "A threat of arrest, blocking or disconnection.",
+        "गिरफ़्तारी, ब्लॉक या कनेक्शन कटने की धमकी।"
+      ],
+      "safe": [
+        "Hang up and talk to someone you trust.",
+        "कॉल काटिए और किसी भरोसेमंद से बात कीजिए।"
+      ],
+      "ex": [
+        "Your account will be blocked today.",
+        "आज ही आपका खाता बंद हो जाएगा।"
+      ]
+    },
+    "reward": {
+      "name": [
+        "Reward",
+        "इनाम"
+      ],
+      "short": [
+        "A prize",
+        "इनाम"
+      ],
+      "icon": "gift",
+      "color": "#b6ff00",
+      "what": [
+        "A prize or easy money.",
+        "इनाम या आसान पैसा।"
+      ],
+      "safe": [
+        "Never pay to receive a prize.",
+        "इनाम पाने के लिए कभी भुगतान न कीजिए।"
+      ],
+      "ex": [
+        "You have won a lucky draw prize!",
+        "आपने लकी ड्रॉ में इनाम जीता है!"
+      ]
+    },
+    "secrecy": {
+      "name": [
+        "Secrecy",
+        "गोपनीयता"
+      ],
+      "short": [
+        "Stay secret",
+        "राज़ रखो"
+      ],
+      "icon": "mask",
+      "color": "#8a5cff",
+      "what": [
+        "“Tell no one” or “stay on the line”.",
+        "“किसी को मत बताइए” या “लाइन पर रहिए”।"
+      ],
+      "safe": [
+        "End the call and tell someone.",
+        "कॉल ख़त्म कीजिए और किसी को बताइए।"
+      ],
+      "ex": [
+        "Don’t tell anyone. Stay on the line.",
+        "किसी को मत बताइए। लाइन पर रहिए।"
+      ]
+    },
+    "authority": {
+      "name": [
+        "Authority",
+        "अधिकार"
+      ],
+      "short": [
+        "Claimed official",
+        "अधिकारी का दावा"
+      ],
+      "icon": "badge",
+      "color": "#2de2e6",
+      "what": [
+        "A claim to be an official.",
+        "खुद को अधिकारी बताना।"
+      ],
+      "safe": [
+        "Call back on a number you find yourself.",
+        "जो नंबर आपने खुद ढूँढा हो, उसी पर कॉल कीजिए।"
+      ],
+      "ex": [
+        "I am calling from the bank’s verification desk.",
+        "मैं बैंक के वेरिफ़िकेशन डेस्क से बोल रहा हूँ।"
+      ]
+    },
+    "secret_ask": {
+      "name": [
+        "Secret ask",
+        "राज़ की माँग"
+      ],
+      "short": [
+        "Asked for OTP",
+        "OTP माँगा"
+      ],
+      "icon": "key",
+      "color": "#ff2d95",
+      "what": [
+        "A request for OTP, PIN, password or CVV.",
+        "OTP, PIN, पासवर्ड या CVV की माँग।"
+      ],
+      "safe": [
+        "Never share these on a call.",
+        "कॉल पर ये कभी न बताइए।"
+      ],
+      "ex": [
+        "Just tell me the OTP you received.",
+        "बस वह OTP बता दीजिए जो आपको मिला है।"
+      ]
+    },
+    "money_ask": {
+      "name": [
+        "Money ask",
+        "पैसे की माँग"
+      ],
+      "short": [
+        "Asked for money",
+        "पैसे माँगे"
+      ],
+      "icon": "coin",
+      "color": "#ff8a00",
+      "what": [
+        "A request for payment or transfer.",
+        "भुगतान या ट्रांसफ़र की माँग।"
+      ],
+      "safe": [
+        "Pay nothing during the call.",
+        "कॉल के दौरान कुछ न भरिए।"
+      ],
+      "ex": [
+        "Pay a small fee to claim it.",
+        "इसे पाने के लिए थोड़ा शुल्क भर दीजिए।"
+      ]
+    },
+    "app_ask": {
+      "name": [
+        "App ask",
+        "ऐप की माँग"
+      ],
+      "short": [
+        "Asked for an app",
+        "ऐप माँगा"
+      ],
+      "icon": "phone",
+      "color": "#2de2e6",
+      "what": [
+        "A request to install an app or share the screen.",
+        "ऐप इंस्टॉल करने या स्क्रीन साझा करने की माँग।"
+      ],
+      "safe": [
+        "Never do this for a caller.",
+        "कॉलर के लिए यह कभी न कीजिए।"
+      ],
+      "ex": [
+        "Install this app and share your screen.",
+        "यह ऐप इंस्टॉल कीजिए और स्क्रीन शेयर कीजिए।"
+      ]
+    }
+  }
+}
