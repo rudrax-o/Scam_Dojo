@@ -1,12 +1,28 @@
-FROM python:3.12-slim
+FROM node:22-bookworm-slim AS frontend
+
 WORKDIR /app
-COPY server/requirements.txt server/requirements.txt
-RUN pip install --no-cache-dir -r server/requirements.txt
-COPY server server
-COPY content content
-COPY web/dist web/dist
-COPY Scam_Dojo.html Scam_Dojo.html
-ENV SCAM_DOJO_HTML=/app/Scam_Dojo.html
-ENV SCAM_DOJO_WEB_DIST=/app/web/dist
-EXPOSE 8000
-CMD ["uvicorn", "app:app", "--app-dir", "server", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers"]
+
+COPY package.json ./
+RUN npm ci
+
+COPY . .
+RUN npm run build
+
+
+FROM python:3.12-slim
+
+WORKDIR /app
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    SCAM_DOJO_WEB_DIST=/app/dist
+
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY . .
+COPY --from=frontend /app/dist ./dist
+
+EXPOSE 10000
+
+CMD ["sh", "-c", "uvicorn app:app --host 0.0.0.0 --port ${PORT:-10000}"]
