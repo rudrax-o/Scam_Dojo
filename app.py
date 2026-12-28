@@ -1042,10 +1042,7 @@ def _generate_caller(call: "game_engine.Call", stage_idx: int, stage_goal: str, 
     try:
         req = _caller_req(call, stage_idx, stage_goal, history, player_text, scripted_line)
         res = call_caller(req, player_text, scripted_line)
-    except HTTPException as exc:
-        # Surface provider states the client must handle (402/403/429/503).
-        if exc.status_code in (402, 403, 429, 503):
-            raise
+    except HTTPException:
         return fallback
     except Exception:  # noqa: BLE001
         return fallback
